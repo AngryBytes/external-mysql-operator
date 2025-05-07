@@ -1,0 +1,6 @@
+apiVersion: extmysql.angrybytes.com/v1
+kind: MySQLDatabase
+metadata:
+  name: test
+spec:
+  secretName: foo
